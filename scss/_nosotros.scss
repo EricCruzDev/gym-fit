@@ -1,0 +1,30 @@
+.nosotros,
+.mision {
+    background-color: $color-secundario;
+    padding: 25px;
+    border-radius: $border-radius;
+    margin-bottom: 30px;
+}
+
+.entrenadores {
+    margin-bottom: 50px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    article {
+        @extend .card-base;
+        margin-bottom: 20px;
+        transition: $transition;
+
+        &:hover {
+            transform: scale(1.02);
+        }
+    }
+
+    img {
+        margin-bottom: 15px;
+    }
+}

@@ -1,0 +1,52 @@
+@mixin tablet {
+    @media (min-width: 768px) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: 1024px) {
+        @content;
+    }
+}
+
+@include tablet {
+
+    .clases-destacadas,
+    .entrenadores,
+    .clases,
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .clases-destacadas h2,
+    .entrenadores h2,
+    .clases h2,
+    .galeria h2 {
+        grid-column: span 2;
+    }
+}
+
+@include desktop {
+
+    main {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .clases-destacadas,
+    .entrenadores,
+    .clases,
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .clases-destacadas h2,
+    .entrenadores h2,
+    .clases h2,
+    .galeria h2 {
+        grid-column: span 3;
+    }
+}

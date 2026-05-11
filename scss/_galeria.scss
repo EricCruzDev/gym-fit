@@ -1,0 +1,21 @@
+.galeria {
+    margin-bottom: 50px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    article {
+        margin-bottom: 20px;
+    }
+
+    img {
+        transition: $transition;
+        height: 250px;
+
+        &:hover {
+            transform: scale(1.03);
+        }
+    }
+}

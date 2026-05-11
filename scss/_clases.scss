@@ -1,0 +1,46 @@
+.clases {
+    margin-bottom: 50px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    article {
+        @extend .card-base;
+        margin-bottom: 20px;
+    }
+
+    img {
+        margin-bottom: 15px;
+    }
+}
+
+.horarios {
+    margin-bottom: 50px;
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        border: 1px solid #333333;
+        padding: 12px;
+        text-align: left;
+    }
+
+    th {
+        background-color: $color-principal;
+        color: black;
+    }
+
+    td {
+        background-color: $color-secundario;
+    }
+}

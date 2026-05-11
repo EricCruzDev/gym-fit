@@ -1,0 +1,92 @@
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: $color-secundario;
+    border-radius: $border-radius;
+    margin-bottom: 40px;
+
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    a {
+        display: inline-block;
+        background-color: $color-principal;
+        color: black;
+        padding: 12px 25px;
+        border-radius: 5px;
+        text-decoration: none;
+        transition: $transition;
+
+        &:hover {
+            background-color: $color-hover;
+        }
+    }
+}
+
+.card-base {
+    background-color: $color-secundario;
+    padding: 15px;
+    border-radius: $border-radius;
+}
+
+.clases-destacadas {
+    margin-bottom: 50px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    article {
+        @extend .card-base;
+        margin-bottom: 20px;
+        transition: $transition;
+
+        &:hover {
+            transform: translateY(-5px);
+        }
+    }
+
+    img {
+        margin-bottom: 15px;
+        height: 200px;
+    }
+}
+
+.beneficios {
+    margin-bottom: 50px;
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    li {
+        margin-bottom: 10px;
+    }
+}
+
+.testimonios {
+    margin-bottom: 50px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    article {
+        @extend .card-base;
+        border-left: 5px solid $color-principal;
+        margin-bottom: 20px;
+    }
+}

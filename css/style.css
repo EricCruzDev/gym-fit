@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  padding: 30px 20px;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.navbar {
+  background-color: #111111 !important;
+  padding: 15px;
+}
+
+.navbar-brand {
+  color: #00ff88 !important;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #00ff88 !important;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.hero a {
+  display: inline-block;
+  background-color: #00ff88;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.hero a:hover {
+  background-color: #00cc6e;
+}
+
+.card-base, .clases article, .entrenadores article, .testimonios article, .clases-destacadas article {
+  background-color: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.clases-destacadas {
+  margin-bottom: 50px;
+}
+.clases-destacadas h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.clases-destacadas article {
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+.clases-destacadas article:hover {
+  transform: translateY(-5px);
+}
+.clases-destacadas img {
+  margin-bottom: 15px;
+  height: 200px;
+}
+
+.beneficios {
+  margin-bottom: 50px;
+}
+.beneficios h2 {
+  margin-bottom: 20px;
+}
+.beneficios ul {
+  padding-left: 20px;
+}
+.beneficios li {
+  margin-bottom: 10px;
+}
+
+.testimonios {
+  margin-bottom: 50px;
+}
+.testimonios h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.testimonios article {
+  border-left: 5px solid #00ff88;
+  margin-bottom: 20px;
+}
+
+.nosotros,
+.mision {
+  background-color: #1a1a1a;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.entrenadores {
+  margin-bottom: 50px;
+}
+.entrenadores h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.entrenadores article {
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+.entrenadores article:hover {
+  transform: scale(1.02);
+}
+.entrenadores img {
+  margin-bottom: 15px;
+}
+
+.clases {
+  margin-bottom: 50px;
+}
+.clases h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.clases article {
+  margin-bottom: 20px;
+}
+.clases img {
+  margin-bottom: 15px;
+}
+
+.horarios {
+  margin-bottom: 50px;
+}
+.horarios h2 {
+  margin-bottom: 20px;
+}
+.horarios table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.horarios th,
+.horarios td {
+  border: 1px solid #333333;
+  padding: 12px;
+  text-align: left;
+}
+.horarios th {
+  background-color: #00ff88;
+  color: black;
+}
+.horarios td {
+  background-color: #1a1a1a;
+}
+
+.galeria {
+  margin-bottom: 50px;
+}
+.galeria h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.galeria article {
+  margin-bottom: 20px;
+}
+.galeria img {
+  transition: 0.3s;
+  height: 250px;
+}
+.galeria img:hover {
+  transform: scale(1.03);
+}
+
+.contacto {
+  margin-bottom: 40px;
+}
+.contacto h2 {
+  margin-bottom: 20px;
+}
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contacto input,
+.contacto textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+}
+.contacto textarea {
+  resize: none;
+  min-height: 120px;
+}
+.contacto button {
+  background-color: #00ff88;
+  color: black;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.contacto button:hover {
+  background-color: #00cc6e;
+}
+
+.informacion,
+.como-empezar {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.como-empezar ol {
+  padding-left: 20px;
+}
+.como-empezar li {
+  margin-bottom: 10px;
+}
+
+.ubicacion,
+.redes-sociales {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.redes-sociales a,
+.ubicacion a {
+  display: inline-block;
+  margin-top: 10px;
+  margin-right: 15px;
+  color: #00ff88;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.redes-sociales a:hover,
+.ubicacion a:hover {
+  color: #00cc6e;
+}
+
+.footer {
+  background-color: #111111;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+  .clases-destacadas,
+  .entrenadores,
+  .clases,
+  .galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .clases-destacadas h2,
+  .entrenadores h2,
+  .clases h2,
+  .galeria h2 {
+    grid-column: span 2;
+  }
+}
+@media (min-width: 1024px) {
+  main {
+    max-width: 1200px;
+    margin: auto;
+  }
+  .clases-destacadas,
+  .entrenadores,
+  .clases,
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .clases-destacadas h2,
+  .entrenadores h2,
+  .clases h2,
+  .galeria h2 {
+    grid-column: span 3;
+  }
+}/*# sourceMappingURL=style.css.map */
