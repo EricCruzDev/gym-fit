@@ -76,3 +76,14 @@
         color: $color-hover;
     }
 }
+
+.redes-sociales a {
+    color: $color-principal;
+    font-size: 3rem;
+    margin-right: 15px;
+    transition: $transition;
+
+    &:hover {
+        color: $color-hover;
+    }
+}
